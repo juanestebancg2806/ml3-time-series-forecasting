@@ -5,6 +5,7 @@ description = "Ejercicios de Aprendizaje Automático III (series de tiempo y pro
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "joblib>=1.6.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "openpyxl>=3.1.5",
