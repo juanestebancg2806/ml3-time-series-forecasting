@@ -100,7 +100,7 @@ uv sync                       # en el otro computador, después de hacer pull
 
 Siempre se suben juntos `pyproject.toml` y `uv.lock`. No se instalan librerías con `pip install` dentro de `.venv/`, porque esos cambios no quedan registrados.
 
-Librerías principales: `pandas`, `numpy`, `matplotlib`, `statsmodels`, `scikit-learn`, `scipy` y `openpyxl` (para leer los archivos de Excel). `ipykernel` va como dependencia de desarrollo para ejecutar los notebooks.
+Librerías principales: `pandas`, `numpy`, `matplotlib`, `statsmodels`, `scikit-learn`, `scipy`, `openpyxl` (para leer los archivos de Excel), `optuna` (optimización bayesiana de hiperparámetros), `pmdarima` (`auto_arima`), `prophet` y `joblib` (caché en disco y ajustes en paralelo). `ipykernel` e `ipywidgets` van como dependencias de desarrollo para ejecutar los notebooks.
 
 ## Referencias
 
