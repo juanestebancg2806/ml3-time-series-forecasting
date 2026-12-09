@@ -225,3 +225,5 @@ __marimo__/
 .DS_Store
 
 cache/
+# Caché en disco del notebook de la bonificación
+cache_bono/
